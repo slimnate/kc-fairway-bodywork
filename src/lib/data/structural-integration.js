@@ -44,18 +44,18 @@ export const fit = {
 	cards: [
 		{
 			id: 'golfers',
-			title: 'Golfers and active people',
+			title: 'Golfers',
 			description: 'Work on hip and upper-back mobility so you can rotate and move more freely.'
 		},
 		{
-			id: 'wide-range',
-			title: 'A wide range of people',
-			description: "If you'd like to move more easily, it's a good place to start."
+			id: 'athletes',
+			title: 'Athletes in training',
+			description: 'Hips, low back, and shoulders that stay tight between workouts.'
 		},
 		{
-			id: 'desk-job',
-			title: 'Desk-job tightness',
-			description: 'Hips, low back, and shoulders that stay stiff after long days seated.'
+			id: 'active',
+			title: 'Active people',
+			description: "If you'd like to move more easily in the things you love doing, it's a good place to start."
 		}
 	]
 };

@@ -34,18 +34,18 @@ export const fit = {
 	heading: "Who it's a good fit for",
 	cards: [
 		{
-			id: 'desk-job',
-			title: 'Desk-job tightness',
-			description: 'Hips, low back, and shoulders that stay stiff after a long day seated.'
-		},
-		{
 			id: 'golfers',
-			title: 'Golfers and active people',
+			title: 'Golfers',
 			description: 'Work on hip and upper-back mobility so you can rotate and move more freely.'
 		},
 		{
-			id: 'stuck',
-			title: 'Anyone who feels stuck',
+			id: 'athletes',
+			title: 'Athletes in training',
+			description: 'Hips, low back, and shoulders that stay tight between workouts.'
+		},
+		{
+			id: 'active',
+			title: 'Active people who feel stuck',
 			description: "Restricted range of motion that stretching alone isn't touching."
 		}
 	]
