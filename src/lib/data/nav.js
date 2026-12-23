@@ -3,6 +3,7 @@
  * @property {string} href - The URL or path the navigation item links to.
  * @property {string} text - The display text for the navigation item.
  * @property {boolean} [featured] - Optional flag to indicate if the item is featured.
+ * @property {NavItem[]} [children] - Optional sub-pages shown under this item.
  */
 
 /** @type {NavItem} */
@@ -17,7 +18,12 @@ const bookNowItem = {
 const navbarItems = [
 	{
 		href: '/services',
-		text: 'Services'
+		text: 'Services',
+		children: [
+			{ href: '/structural-integration', text: 'Structural Integration' },
+			{ href: '/golf', text: 'Golf' },
+			{ href: '/myofascial-release', text: 'Myofascial Release' }
+		]
 	},
 	{
 		href: '/about',
@@ -26,6 +32,10 @@ const navbarItems = [
 	{
 		href: '/blog',
 		text: 'Blog'
+	},
+	{
+		href: '/contact',
+		text: 'Contact'
 	},
 	bookNowItem
 ];
@@ -44,6 +54,10 @@ const footerNavItems = [
 	{
 		href: '/structural-integration',
 		text: 'Structural Integration'
+	},
+	{
+		href: '/golf',
+		text: 'Golf'
 	},
 	{
 		href: '/about',

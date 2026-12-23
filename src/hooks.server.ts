@@ -28,6 +28,18 @@ if (adminEnabled) {
 	);
 }
 
+// Old links like /blog//psoas-... (double slash) go to the clean address.
+const fixDoubleSlashes: Handle = async ({ event, resolve }) => {
+	const { pathname, search } = event.url;
+	if (pathname.includes('//')) {
+		return new Response(null, {
+			status: 301,
+			headers: { location: pathname.replace(/\/{2,}/g, '/') + search }
+		});
+	}
+	return resolve(event);
+};
+
 const blockAdminRoutes: Handle = async ({ event, resolve }) => {
 	if (
 		!adminEnabled &&
@@ -39,8 +51,8 @@ const blockAdminRoutes: Handle = async ({ event, resolve }) => {
 };
 
 export const handle: Handle = adminEnabled
-	? sequence(authKitHandle())
-	: sequence(blockAdminRoutes);
+	? sequence(fixDoubleSlashes, authKitHandle())
+	: sequence(fixDoubleSlashes, blockAdminRoutes);
 
 // Handle errors that occur during server-side rendering or in load functions
 export const handleError: HandleServerError = ({ error, event, status, message }) => {

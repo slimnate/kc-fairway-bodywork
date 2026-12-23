@@ -113,7 +113,7 @@
 		</li>
 
 		<!-- Loop through navItems and create a list item for each -->
-		{#each navItems as { href, text, featured }, index}
+		{#each navItems as { href, text, featured, children }, index}
 			<!-- Insert home icon in the middle on desktop -->
 			{#if !isHomePage && index === middleIndex}
 				<li class="hidden md:flex md:items-center md:justify-center">
@@ -130,9 +130,9 @@
 					</a>
 				</li>
 			{/if}
-			<li class:featured class="relative shrink-0 md:mt-0 md:mb-0 md:flex md:items-center">
+			<li class:featured class="group/dd relative shrink-0 md:mt-0 md:mb-0 md:flex md:items-center">
 				<a
-					class="text-secondary peer mx-auto inline-flex justify-start rounded-none border-none bg-transparent p-4 px-5 text-2xl font-semibold uppercase md:text-xl md:font-normal md:py-2"
+					class="text-secondary peer mx-auto inline-flex justify-start rounded-none border-none bg-transparent p-4 px-5 text-2xl font-semibold uppercase md:px-2 md:py-2 md:text-base md:font-normal lg:px-5 lg:text-xl"
 					onclick={closeNavMenu}
 					{href}
 				>
@@ -142,6 +142,24 @@
 				<span
 					class="bg-secondary absolute bottom-[10%] left-1/2 hidden h-[2px] w-0 transition-all duration-300 ease-in-out peer-hover:left-[25%] peer-hover:w-[50%] md:absolute md:block"
 				></span>
+				{#if children?.length}
+					<!-- Sub-pages: always listed under the item on phones; dropdown on hover/focus on desktop -->
+					<ul
+						class="flex flex-col pb-2 md:absolute md:top-full md:left-1/2 md:z-50 md:hidden md:min-w-60 md:-translate-x-1/2 md:rounded-box md:bg-base-100 md:p-2 md:shadow-lg md:group-focus-within/dd:flex md:group-hover/dd:flex"
+					>
+						{#each children as child}
+							<li>
+								<a
+									href={child.href}
+									onclick={closeNavMenu}
+									class="text-secondary/85 hover:text-secondary block px-5 py-1.5 text-lg font-normal md:rounded-md md:px-4 md:py-2 md:text-left md:text-base md:whitespace-nowrap md:hover:bg-base-200"
+								>
+									{child.text}
+								</a>
+							</li>
+						{/each}
+					</ul>
+				{/if}
 			</li>
 		{/each}
 	</ul>
@@ -175,6 +193,7 @@
 			background-color: color-mix(in oklab, var(--color-base-100) 10%, transparent);
 			backdrop-filter: blur(10px);
 			height: 100vh;
+			overflow-y: auto; /* longer menu: let it scroll on short phones */
 			transform: translateX(-100%);
 			transition:
 				transform 0.3s ease-in-out,

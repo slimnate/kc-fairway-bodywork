@@ -1,13 +1,10 @@
 <script lang="ts">
+	import JsonLd from './JsonLd.svelte';
 	import { buildTestimonialsJsonLd } from '$lib/seo/testimonials-schema';
 
 	const jsonLd = buildTestimonialsJsonLd();
 </script>
 
-<svelte:head>
-	{#if jsonLd}
-		<script type="application/ld+json">
-			{JSON.stringify(jsonLd)}
-		</script>
-	{/if}
-</svelte:head>
+{#if jsonLd}
+	<JsonLd data={jsonLd} />
+{/if}
