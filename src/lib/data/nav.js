@@ -27,15 +27,12 @@ const navbarItems = [
 	},
 	{
 		href: '/about',
-		text: 'About'
+		text: 'About',
+		children: [{ href: '/contact', text: 'Contact' }]
 	},
 	{
 		href: '/blog',
 		text: 'Blog'
-	},
-	{
-		href: '/contact',
-		text: 'Contact'
 	},
 	bookNowItem
 ];
