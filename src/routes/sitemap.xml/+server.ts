@@ -1,7 +1,5 @@
 import type { RequestHandler } from './$types';
-import { ConvexHttpClient } from 'convex/browser';
-import { PUBLIC_CONVEX_URL } from '$env/static/public';
-import { api } from '../../convex/_generated/api';
+import { listPublishedPosts, type BlogPostSummary } from '$lib/server/blog';
 import meta from '$lib/data/meta.js';
 
 const STATIC_PATHS = [
@@ -41,8 +39,14 @@ function buildUrlEntry(loc: string, lastmod?: number): string {
 }
 
 export const GET: RequestHandler = async () => {
-	const client = new ConvexHttpClient(PUBLIC_CONVEX_URL);
-	const posts = await client.query(api.blog.getPublishedPosts, {});
+	// Same post list and clean slugs as the blog pages. If the blog data is down,
+	// still return the main pages instead of failing the whole sitemap.
+	let posts: BlogPostSummary[] = [];
+	try {
+		posts = await listPublishedPosts();
+	} catch (err) {
+		console.error('[sitemap] blog posts unavailable', err);
+	}
 
 	const staticEntries = STATIC_PATHS.map((path) => buildUrlEntry(locForPath(path)));
 	const blogEntries = posts.map((post) =>
