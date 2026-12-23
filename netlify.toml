@@ -1,7 +1,3 @@
-[build.environment]
-  # Pin Node so the site's server code always runs on the same version.
-  NODE_VERSION = "22"
-
 [[headers]]
   for = "/*"
   [headers.values]

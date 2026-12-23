@@ -3,9 +3,6 @@
 	"private": true,
 	"version": "0.0.1",
 	"type": "module",
-	"engines": {
-		"node": ">=22.12.0"
-	},
 	"scripts": {
 		"dev": "node scripts/dev.mjs",
 		"dev:no-admin": "node scripts/dev.mjs --no-admin",
@@ -20,7 +17,7 @@
 	"devDependencies": {
 		"@eslint/compat": "^1.2.5",
 		"@eslint/js": "^9.18.0",
-		"@sveltejs/adapter-netlify": "^5.2.4",
+		"@sveltejs/adapter-auto": "^6.0.0",
 		"@sveltejs/kit": "^2.16.0",
 		"@sveltejs/vite-plugin-svelte": "^5.0.0",
 		"@tailwindcss/forms": "^0.5.9",
@@ -55,6 +52,7 @@
 		"convex-svelte": "^0.0.12",
 		"marked": "^17.0.1",
 		"openai": "^6.16.0",
+		"sanitize-html": "^2.17.0",
 		"workos-convex-sveltekit": "^1.1.1"
 	}
 }
