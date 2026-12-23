@@ -27,7 +27,7 @@
 	<StructuredData />
 	<Navbar siteName={meta.name} navItems={navbarItems} />
 
-	<div class="bg-base-200 text-primary flex min-h-screen flex-col justify-between px-12">
+	<div class="bg-base-200 text-primary flex min-h-screen flex-col justify-between px-4 md:px-12">
 		<div class="parallax-bg flex grow flex-col text-center">
 			<main id="main-content" class="flex grow flex-col">
 				{@render children?.()}
