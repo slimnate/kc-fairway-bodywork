@@ -9,6 +9,7 @@
  * @typedef {Object} GolfMetric
  * @property {string} id
  * @property {string} label
+ * @property {string} [value] - Average gain shown on the card, e.g. "+6 yds"
  *
  * @typedef {Object} GolfFaqItem
  * @property {string} id
@@ -58,16 +59,16 @@ export const golfFocusAreas = [
 export const golfBeforeAfter = {
 	heading: 'A real before and after',
 	paragraph1:
-		'I wanted to see what better rotation could do, so I tested it. A golf client hit 20 drives on a simulator after a standard warm-up. We did a bodywork session, then we went back the next day and repeated the exact same warm-up and hit 20 more. Comparing the top 5 drives from each round, his total distance, carry, and ball speed all went up, and I saw more rotation in his swing.',
+		'I wanted to see what better rotation could do, so I tested it. A golf client hit 20 drives on a simulator after a standard warm-up. We did a bodywork session, then we went back the next day and repeated the exact same warm-up and hit 20 more. Comparing the top 5 drives from each round, his ball speed went up about 3 mph, his carry about 6 yards and his total distance about 6 yards. His fastest swing went from 117 mph to 127 mph, and I saw more rotation in his swing.',
 	paragraph2:
 		"It took a few swings to get used to the extra motion, so his accuracy and spread were a little wider at first. That's one client in one session, not a promise, but it's the kind of change I'm working toward."
 };
 
 /** @type {GolfMetric[]} */
 export const golfMetrics = [
-	{ id: 'total-distance', label: 'Total distance' },
-	{ id: 'carry', label: 'Carry' },
-	{ id: 'ball-speed', label: 'Ball speed' }
+	{ id: 'total-distance', label: 'Total distance', value: '+6 yds' },
+	{ id: 'carry', label: 'Carry', value: '+6 yds' },
+	{ id: 'ball-speed', label: 'Ball speed', value: '+3 mph' }
 ];
 
 export const golfNotGolfer = {
