@@ -120,10 +120,10 @@
 			{#each golfMetrics as metric (metric.id)}
 				<div class="card bg-base-100 shadow">
 					<div class="card-body items-center gap-2 p-3 text-center md:p-4">
-						<span class="text-secondary text-3xl font-bold leading-none md:text-4xl" aria-hidden="true"
-							>↑</span
+						<span class="text-secondary text-2xl font-bold leading-none whitespace-nowrap md:text-4xl" aria-hidden="true"
+							>{metric.value ?? '↑'}</span
 						>
-						<span class="sr-only">increased</span>
+						<span class="sr-only">increased {metric.value ? `by about ${metric.value}` : ''}</span>
 						<span class="text-sm font-medium md:text-base">{metric.label}</span>
 					</div>
 				</div>
