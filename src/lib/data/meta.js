@@ -69,20 +69,16 @@ const metadata = {
 	ogImage: '/img/og-preview.jpg',
 
 	openingHoursDisplay: [
-		'Monday: 10:00 AM – 7:30 PM',
-		'Tuesday: 10:00 AM – 7:30 PM',
-		'Wednesday: 10:00 AM – 7:30 PM',
-		'Thursday: 10:00 AM – 7:30 PM',
+		'Monday: 10:00 AM – 7:00 PM',
+		'Tuesday: 10:00 AM – 7:00 PM',
+		'Wednesday: 10:00 AM – 7:00 PM',
+		'Thursday: 10:00 AM – 7:00 PM',
 		'Friday: 10:00 AM – 7:00 PM',
 		'Saturday: 10:00 AM – 4:00 PM',
 		'Sunday: Closed'
 	],
 	openingHours: [
-		'Mo 10:00-19:30',
-		'Tu 10:00-19:30',
-		'We 10:00-19:30',
-		'Th 10:00-19:30',
-		'Fr 10:00-19:00',
+		'Mo-Fr 10:00-19:00',
 		'Sa 10:00-16:00'
 	],
 
