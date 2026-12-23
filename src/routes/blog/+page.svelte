@@ -1,11 +1,10 @@
 <script lang="ts">
+	import { useQuery } from 'convex-svelte';
+	import { api } from '../../convex/_generated/api';
 	import { page } from '$app/stores';
 	import { goto } from '$app/navigation';
 	import meta, { getPageDescription } from '$lib/data/meta';
 	import SeoHead from '$lib/components/SeoHead.svelte';
-	import type { PageData } from './$types';
-
-	let { data }: { data: PageData } = $props();
 
 	// Read from URL query parameters (automatically updates when URL changes)
 	const selectedTag = $derived($page.url.searchParams.get('tag') || null);
@@ -23,27 +22,18 @@
 		}
 	});
 
-	// Posts are loaded on the server (+page.server.ts), so they are in the page's HTML for Google.
-	// Tag and search filtering happens here in the browser.
-	const postsLoading = false;
-	const postsQuery = $derived({ data: data.loadFailed ? null : data.posts });
-	const allPosts = $derived(
-		data.posts.filter((post) => {
-			if (selectedTag && !post.tags.includes(selectedTag)) return false;
-			const q = searchQuery.trim().toLowerCase();
-			if (!q) return true;
-			return (
-				post.title.toLowerCase().includes(q) ||
-				(post.excerpt ?? '').toLowerCase().includes(q) ||
-				post.tags.some((t) => t.toLowerCase().includes(q))
-			);
-		})
-	);
+	// Query published posts
+	const postsQuery = useQuery(api.blog.getPublishedPosts, () => ({
+		tags: selectedTag ? [selectedTag] : undefined,
+		search: searchQuery || undefined
+	}));
+	const allPosts = $derived(postsQuery?.data || []);
+	const postsLoading = $derived(postsQuery?.isLoading);
 
 	// Get all unique tags from posts
 	const allTags = $derived(
 		Array.from(
-			new Set(data.posts.flatMap((post) => post.tags).filter((tag) => tag && tag.length > 0))
+			new Set(allPosts.flatMap((post) => post.tags).filter((tag) => tag && tag.length > 0))
 		).sort()
 	);
 
@@ -58,8 +48,7 @@
 		return new Date(timestamp).toLocaleDateString('en-US', {
 			year: 'numeric',
 			month: 'long',
-			day: 'numeric',
-			timeZone: 'America/Chicago'
+			day: 'numeric'
 		});
 	}
 
@@ -221,7 +210,7 @@
 			</div>
 		{:else}
 			<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-				{#each paginatedPosts as post (post.slug)}
+				{#each paginatedPosts as post}
 					<a
 						href="/blog/{post.slug}"
 						class="card bg-base-100/70 group border-primary/30 hover:border-primary h-full transform border-2 shadow-lg transition-all hover:scale-105 hover:shadow-xl"
