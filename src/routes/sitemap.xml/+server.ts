@@ -1,7 +1,5 @@
 import type { RequestHandler } from './$types';
-import { ConvexHttpClient } from 'convex/browser';
-import { PUBLIC_CONVEX_URL } from '$env/static/public';
-import { api } from '../../convex/_generated/api';
+import { getAllPosts } from '$lib/blog/posts';
 import meta from '$lib/data/meta.js';
 
 const STATIC_PATHS = [
@@ -32,21 +30,20 @@ function locForPath(path: string): string {
 	return `${meta.siteUrl}${path}`;
 }
 
-function buildUrlEntry(loc: string, lastmod?: number): string {
+function buildUrlEntry(loc: string, lastmod?: string): string {
 	const lastmodTag =
 		lastmod != null
-			? `\n    <lastmod>${new Date(lastmod).toISOString().split('T')[0]}</lastmod>`
+			? `\n    <lastmod>${lastmod}</lastmod>`
 			: '';
 	return `  <url>\n    <loc>${escapeXml(loc)}</loc>${lastmodTag}\n  </url>`;
 }
 
-export const GET: RequestHandler = async () => {
-	const client = new ConvexHttpClient(PUBLIC_CONVEX_URL);
-	const posts = await client.query(api.blog.getPublishedPosts, {});
+export const GET: RequestHandler = () => {
+	const posts = getAllPosts();
 
 	const staticEntries = STATIC_PATHS.map((path) => buildUrlEntry(locForPath(path)));
 	const blogEntries = posts.map((post) =>
-		buildUrlEntry(`${meta.siteUrl}/blog/${post.slug}`, post.updatedAt ?? post.publishedAt)
+		buildUrlEntry(`${meta.siteUrl}/blog/${post.slug}`, post.updated || undefined)
 	);
 
 	const body = `<?xml version="1.0" encoding="UTF-8"?>
