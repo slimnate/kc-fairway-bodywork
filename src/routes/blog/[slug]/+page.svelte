@@ -1,55 +1,28 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import { useQuery } from 'convex-svelte';
-	import { api } from '../../../convex/_generated/api';
 	import type { PageData } from './$types';
 	import meta, { ogImageUrl } from '$lib/data/meta';
 	import SeoHead from '$lib/components/SeoHead.svelte';
+	import { formatPostDate } from '$lib/blog/format';
 
-	const slug = $derived($page.params.slug);
-
-	// Get SSR data from page load
 	let { data }: { data: PageData } = $props();
-
-	// Get related posts (posts with similar tags)
-	const relatedPostsQuery = useQuery(api.blog.getPublishedPosts, () =>
-		data.post && data.post.tags.length > 0
-			? {
-					tags: data.post.tags,
-					limit: 4
-				}
-			: { limit: 4 }
-	);
-	const relatedPosts = $derived(
-		relatedPostsQuery?.data?.filter((p) => p.slug !== slug).slice(0, 3) || []
-	);
-	const relatedPostsLoading = $derived(relatedPostsQuery?.isLoading);
-
-	function formatDate(timestamp: number | undefined) {
-		if (!timestamp) return '';
-		return new Date(timestamp).toLocaleDateString('en-US', {
-			year: 'numeric',
-			month: 'long',
-			day: 'numeric'
-		});
-	}
+	const relatedPosts = $derived(data.related);
 </script>
 
 <SeoHead
 	title="{data.post.title} - {meta.title}"
 	description={data.post.excerpt ?? meta.description}
 	keywords={data.post.tags.join(', ')}
-	ogImage={data.post.featuredImageUrl ?? ogImageUrl}
+	ogImage={data.post.cover ? `${meta.siteUrl}${data.post.cover}` : ogImageUrl}
 />
 
 <!-- Hero Section -->
 	<section class="px-6 pt-32">
 		<div class="bg-base-300/50 mx-auto max-w-6xl rounded-md border-1 px-8">
 			<!-- Featured Image -->
-			{#if data.coverImageUrl}
+			{#if data.post.cover}
 				<div class="mb-8 overflow-hidden rounded-2xl">
 					<img
-						src={data.coverImageUrl}
+						src={data.post.cover}
 						alt={data.post.title}
 						width="1200"
 						height="630"
@@ -74,31 +47,20 @@
 				<div class="flex flex-wrap items-center justify-between gap-4 text-sm">
 					{#if data.post.author}
 						<div class="flex items-center gap-2">
-							{#if data.post.author.profilePictureUrl}
-								<img
-									src={data.post.author.profilePictureUrl}
-									alt="{data.post.author.firstName} {data.post.author.lastName}"
-									width="40"
-									height="40"
-									loading="lazy"
-									decoding="async"
-									class="h-10 w-10 rounded-full"
-								/>
-							{:else}
-								<div
-									class="bg-primary/10 text-primary flex h-10 w-10 items-center justify-center rounded-full font-semibold"
-								>
-									{data.post.author.firstName?.[0] || 'A'}
-								</div>
-							{/if}
-							<span class="text-base-content/80">
-								{data.post.author.firstName}
-								{data.post.author.lastName}
-							</span>
+							<img
+								src="/img/snelly.webp"
+								alt={data.post.author}
+								width="40"
+								height="40"
+								loading="lazy"
+								decoding="async"
+								class="h-10 w-10 rounded-full object-cover"
+							/>
+							<span class="text-base-content/80">{data.post.author}</span>
 						</div>
 					{/if}
-					{#if data.post.publishedAt}
-						<span class="text-base-content/60">{formatDate(data.post.publishedAt)}</span>
+					{#if data.post.published}
+						<span class="text-base-content/60">{formatPostDate(data.post.published)}</span>
 					{/if}
 				</div>
 
@@ -107,7 +69,7 @@
 					<div class="flex flex-wrap gap-2">
 						{#each data.post.tags as tag}
 							<a
-								href="/blog?tag={tag}"
+								href="/blog?tag={encodeURIComponent(tag)}"
 								class="badge border-primary/30 bg-primary/10 text-primary hover:border-primary hover:bg-primary/20 shadow-sm transition-all"
 							>
 								{tag}
@@ -129,37 +91,7 @@
 	</section>
 
 	<!-- Related Posts Section -->
-	{#if relatedPostsLoading}
-		<section class="bg-blur px-6 pt-24 pb-12">
-			<div class="mx-auto max-w-7xl">
-				<h2
-					class="text-primary text-shadow-primary-content mb-6 text-center text-3xl font-bold uppercase text-shadow-md md:text-4xl"
-				>
-					Related Posts
-				</h2>
-				<div class="flex justify-center py-12">
-					<span class="loading loading-spinner loading-lg text-primary"></span>
-				</div>
-			</div>
-		</section>
-	{:else if relatedPostsQuery && !relatedPostsQuery.data}
-		<section class="bg-blur px-6 pt-24 pb-12">
-			<div class="mx-auto max-w-7xl">
-				<h2
-					class="text-primary text-shadow-primary-content mb-6 text-center text-3xl font-bold uppercase text-shadow-md md:text-4xl"
-				>
-					Related Posts
-				</h2>
-				<div
-					class="card border-error/30 from-base-100 to-base-200 mx-auto max-w-2xl rounded-2xl border-2 bg-linear-to-br shadow-xl"
-				>
-					<div class="card-body py-8 text-center">
-						<p class="text-base-content/80">Unable to load related posts.</p>
-					</div>
-				</div>
-			</div>
-		</section>
-	{:else if relatedPosts.length > 0}
+	{#if relatedPosts.length > 0}
 		<section class="bg-blur px-6 pt-24 pb-12">
 			<div class="mx-auto max-w-7xl">
 				<h2
@@ -173,9 +105,18 @@
 							href="/blog/{relatedPost.slug}"
 							class="card bg-base-100/70 group border-primary/30 hover:border-primary h-full transform border-2 shadow-lg transition-all hover:scale-105 hover:shadow-xl"
 						>
-							{#if relatedPost.featuredImageStorageId}
-								<!-- Note: Related posts would need their cover images resolved too -->
-								<!-- For now, we'll skip the image display in related posts -->
+							{#if relatedPost.cover}
+								<figure class="h-32 overflow-hidden">
+									<img
+										src={relatedPost.cover}
+										alt={relatedPost.title}
+										width="1200"
+										height="630"
+										loading="lazy"
+										decoding="async"
+										class="h-full w-full object-cover"
+									/>
+								</figure>
 							{/if}
 							<div class="card-body p-4">
 								<h3

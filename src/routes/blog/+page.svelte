@@ -1,10 +1,12 @@
 <script lang="ts">
-	import { useQuery } from 'convex-svelte';
-	import { api } from '../../convex/_generated/api';
 	import { page } from '$app/stores';
 	import { goto } from '$app/navigation';
 	import meta, { getPageDescription } from '$lib/data/meta';
 	import SeoHead from '$lib/components/SeoHead.svelte';
+	import { formatPostDate } from '$lib/blog/format';
+	import type { PageData } from './$types';
+
+	let { data }: { data: PageData } = $props();
 
 	// Read from URL query parameters (automatically updates when URL changes)
 	const selectedTag = $derived($page.url.searchParams.get('tag') || null);
@@ -22,19 +24,21 @@
 		}
 	});
 
-	// Query published posts
-	const postsQuery = useQuery(api.blog.getPublishedPosts, () => ({
-		tags: selectedTag ? [selectedTag] : undefined,
-		search: searchQuery || undefined
-	}));
-	const allPosts = $derived(postsQuery?.data || []);
-	const postsLoading = $derived(postsQuery?.isLoading);
-
-	// Get all unique tags from posts
+	// Every post is in the page already; filter by tag and search here.
 	const allTags = $derived(
-		Array.from(
-			new Set(allPosts.flatMap((post) => post.tags).filter((tag) => tag && tag.length > 0))
-		).sort()
+		Array.from(new Set(data.posts.flatMap((post) => post.tags).filter(Boolean))).sort()
+	);
+	const allPosts = $derived(
+		data.posts.filter((post) => {
+			if (selectedTag && !post.tags.includes(selectedTag)) return false;
+			if (!searchQuery) return true;
+			const q = searchQuery.toLowerCase();
+			return (
+				post.title.toLowerCase().includes(q) ||
+				post.excerpt.toLowerCase().includes(q) ||
+				post.tags.some((tag) => tag.toLowerCase().includes(q))
+			);
+		})
 	);
 
 	// Paginate posts
@@ -42,15 +46,6 @@
 	const paginatedPosts = $derived(
 		allPosts.slice((currentPage - 1) * postsPerPage, currentPage * postsPerPage)
 	);
-
-	function formatDate(timestamp: number | undefined) {
-		if (!timestamp) return '';
-		return new Date(timestamp).toLocaleDateString('en-US', {
-			year: 'numeric',
-			month: 'long',
-			day: 'numeric'
-		});
-	}
 
 	function handleTagClick(tag: string) {
 		const newTag = selectedTag === tag ? null : tag;
@@ -136,30 +131,26 @@
 				<p class="text-primary mb-4 text-sm font-semibold uppercase">Filter by Tag:</p>
 
 				<div class="flex flex-wrap justify-center gap-2">
-					{#if postsLoading}
-						<div class="skeleton h-8 w-28"></div>
-					{:else}
+					<button
+						class="badge badge-lg border-primary/30 hover:border-primary hover:bg-primary/20 cursor-pointer transition-all {selectedTag ===
+						null
+							? 'bg-primary text-primary-content'
+							: 'bg-primary/10 text-primary'}"
+						onclick={handleClearTag}
+					>
+						All Posts
+					</button>
+					{#each allTags as tag}
 						<button
 							class="badge badge-lg border-primary/30 hover:border-primary hover:bg-primary/20 cursor-pointer transition-all {selectedTag ===
-							null
+							tag
 								? 'bg-primary text-primary-content'
 								: 'bg-primary/10 text-primary'}"
-							onclick={handleClearTag}
+							onclick={() => handleTagClick(tag)}
 						>
-							All Posts
+							{tag}
 						</button>
-						{#each allTags as tag}
-							<button
-								class="badge badge-lg border-primary/30 hover:border-primary hover:bg-primary/20 cursor-pointer transition-all {selectedTag ===
-								tag
-									? 'bg-primary text-primary-content'
-									: 'bg-primary/10 text-primary'}"
-								onclick={() => handleTagClick(tag)}
-							>
-								{tag}
-							</button>
-						{/each}
-					{/if}
+					{/each}
 				</div>
 			</div>
 		{/if}
@@ -169,35 +160,7 @@
 <!-- Posts Grid Section -->
 <section class="bg-blur grow px-6 py-12 pt-24">
 	<div class="mx-auto max-w-7xl">
-		{#if postsLoading}
-			<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-				{#each Array(3) as _, i}
-					<div class="flex justify-center py-12">
-						<div class="flex w-full flex-col gap-4">
-							<div class="skeleton h-32 w-full"></div>
-							<div class="skeleton h-4 w-28"></div>
-							<div class="skeleton h-4 w-full"></div>
-							<div class="skeleton h-4 w-full"></div>
-						</div>
-					</div>
-				{/each}
-			</div>
-		{:else if postsQuery && !postsQuery.data}
-			<div
-				class="card border-error/30 from-base-100 to-base-200 mx-auto max-w-2xl rounded-2xl border-2 bg-linear-to-br shadow-xl"
-			>
-				<div class="card-body py-12 text-center">
-					<h2
-						class="card-title from-error to-error/70 justify-center bg-linear-to-r bg-clip-text text-2xl font-bold text-transparent"
-					>
-						Failed to Load Posts
-					</h2>
-					<p class="text-base-content/80 mb-4">
-						Unable to load blog posts. Please try again later.
-					</p>
-				</div>
-			</div>
-		{:else if paginatedPosts.length === 0}
+		{#if paginatedPosts.length === 0}
 			<div class="card bg-base-100/70 mx-auto max-w-2xl border-2 shadow-xl">
 				<div class="card-body py-12 text-center">
 					<p class="text-base-content/60 text-lg">No blog posts found</p>
@@ -215,10 +178,10 @@
 						href="/blog/{post.slug}"
 						class="card bg-base-100/70 group border-primary/30 hover:border-primary h-full transform border-2 shadow-lg transition-all hover:scale-105 hover:shadow-xl"
 					>
-						{#if post.featuredImageUrl}
+						{#if post.cover}
 							<figure class="h-48 overflow-hidden">
 								<img
-									src={post.featuredImageUrl}
+									src={post.cover}
 									alt={post.title}
 									width="1200"
 									height="630"
@@ -253,10 +216,10 @@
 							</div>
 							<div class="text-base-content/60 mt-2 flex items-center justify-between text-xs">
 								{#if post.author}
-									<span>{post.author.firstName} {post.author.lastName}</span>
+									<span>{post.author}</span>
 								{/if}
-								{#if post.publishedAt}
-									<span>{formatDate(post.publishedAt)}</span>
+								{#if post.published}
+									<span>{formatPostDate(post.published)}</span>
 								{/if}
 							</div>
 						</div>
