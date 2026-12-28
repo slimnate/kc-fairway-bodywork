@@ -12,6 +12,7 @@
  * published: 2026-03-16
  * updated: 2026-03-16
  * cover: /img/blog/my-post/cover.jpg
+ * coverAlt: What the cover photo shows
  * author: Anthony Snell
  * ---
  * ## First heading
@@ -29,7 +30,11 @@ export type BlogPostSummary = {
 	/** YYYY-MM-DD */
 	updated: string;
 	cover: string;
+	/** Describes the cover photo for Google and screen readers. */
+	coverAlt: string;
 	author: string;
+	/** Estimated minutes to read the post. */
+	readMinutes: number;
 };
 
 export type BlogPost = BlogPostSummary & { content: string };
@@ -39,6 +44,17 @@ const files = import.meta.glob('/src/lib/blog/posts/*.md', {
 	import: 'default',
 	eager: true
 }) as Record<string, string>;
+
+/** About 225 words a minute, rounded, never less than 1. */
+function readingMinutes(markdown: string): number {
+	const text = markdown
+		.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+		.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+		.replace(/<[^>]+>/g, ' ')
+		.replace(/[#>*_`|]/g, ' ');
+	const words = text.split(/\s+/).filter((w) => /[A-Za-z0-9]/.test(w)).length;
+	return Math.max(1, Math.round(words / 225));
+}
 
 function parsePost(filePath: string, raw: string): BlogPost {
 	const slug = filePath
@@ -68,7 +84,9 @@ function parsePost(filePath: string, raw: string): BlogPost {
 		published: header.published ?? '',
 		updated: header.updated || header.published || '',
 		cover: header.cover ?? '',
+		coverAlt: header.coverAlt ?? '',
 		author: header.author ?? '',
+		readMinutes: readingMinutes(content),
 		content: content.trim()
 	};
 }
@@ -103,7 +121,12 @@ export function getRelatedPosts(post: BlogPostSummary): BlogPostSummary[] {
 		.map(({ p }) => summary(p));
 }
 
-/** The post text as HTML. Posts are written by us, so no extra cleaning is needed. */
+/**
+ * The post text as HTML. Posts are written by us, so no extra cleaning is needed.
+ * The page already shows the title as the only big heading, so any "# " heading
+ * inside a post becomes a section heading ("## ").
+ */
 export function renderPost(post: BlogPost): string {
-	return marked.parse(post.content, { gfm: true, breaks: true, async: false }) as string;
+	const content = post.content.replace(/^# /gm, '## ');
+	return marked.parse(content, { gfm: true, breaks: false, async: false }) as string;
 }

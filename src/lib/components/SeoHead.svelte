@@ -8,7 +8,8 @@
 		keywords = '',
 		ogImage = ogImageUrl,
 		canonical: canonicalOverride,
-		noindex = false
+		noindex = false,
+		ogType = 'website'
 	}: {
 		title: string;
 		description?: string;
@@ -17,6 +18,8 @@
 		/** Override auto-derived canonical (e.g. blog pagination query strings). */
 		canonical?: string;
 		noindex?: boolean;
+		/** "article" for blog posts, "website" for everything else. */
+		ogType?: string;
 	} = $props();
 
 	const canonical = $derived(canonicalOverride ?? getCanonicalUrl(page.url.pathname));
@@ -37,7 +40,7 @@
 	<meta property="og:description" content={description} />
 	<meta property="og:image" content={ogImage} />
 	<meta property="og:url" content={canonical} />
-	<meta property="og:type" content="website" />
+	<meta property="og:type" content={ogType} />
 	<meta property="og:site_name" content={meta.name} />
 
 	<meta name="twitter:card" content="summary_large_image" />
