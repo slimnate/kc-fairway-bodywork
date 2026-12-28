@@ -1,193 +1,62 @@
 ---
-title: The Psoas Muscle
-excerpt: The psoas muscle is one of the most important—and overlooked—muscles in the body. Learn its anatomy, function, and how it influences movement, stability, and performance.
-tags: Anatomy, Movement, Education, Low Back Health, Low Back Pain
+title: The Psoas Muscle: What It Is and What It Does
+excerpt: The psoas is the main muscle linking your low back to your legs. Here is where it sits, what it does, and why it matters for your hips, low back and golf swing.
+tags: Low Back and Hips, Mobility
 published: 2026-04-03
-updated: 2026-04-13
-cover: 
+updated: 2026-12-24
+cover:
+coverAlt:
 author: Anthony Snell
 ---
-# The Psoas Muscle: Anatomy, Function, and Why It Matters
+The psoas (say it "SO-az") is one of the most talked about muscles in my world, and one of the most misunderstood. People call it a hip flexor and stop there. It does a lot more than that!
 
- 
+This post is the quick tour: where it lives and what it does. If your hips always feel tight or your low back aches after sitting, read the follow up, [Tight Hips and Low Back Pain? Check Your Psoas](/blog/psoas-storage-of-all-stress).
 
-Deep within the body sits one of the most important—and most misunderstood—muscles involved in human movement.
+> **Quick takeaways**
+> 
+> - The psoas connects your lower spine to the top of your thigh bone.
+> - It lifts your leg, and it helps steady your low back, especially when you sit.
+> - Nerves that run to your legs pass right through it.
+> - It sits deep in your belly, so it takes skill to work on safely.
 
-The **psoas muscle**.
+## Where it lives
 
-It doesn’t get the same attention as the glutes, hamstrings, or even the quads…\
-But it plays a central role in how your body moves, stabilizes, and transfers force.
+Your psoas starts on the front and sides of your spine, from the last rib level (T12) down through your lumbar spine. It runs down through your pelvis, blends with the iliacus muscle and attaches to a small bump on the inside of your thigh bone called the lesser trochanter.
 
-To really understand how it affects movement, you have to understand what it is anatomically.
+Together, the psoas and iliacus are called the **iliopsoas**. It is the main muscle that ties your low back to your legs. That is a big reason it shows up in so many hip and low back problems.
 
-***
+Some people also have a small **psoas minor** sitting on top of it. About 60 to 65% of people have one. It does not do much on its own.
 
-## Anatomy of the Psoas
+## What it does
 
-The psoas is part of a group called the **iliopsoas**, which includes:
+### Lifts your leg
 
-* Psoas major
-* Psoas minor (not present in everyone)
-* Iliacus
+This is the job everyone knows. Your psoas pulls your thigh up toward your body when you walk, run, climb stairs or swing a knee up on the golf course.
 
-The **psoas major** is the primary muscle people are referring to when they say “psoas.”
+### Steadies your low back
 
-### Origin and Insertion
+Because it attaches right to your lumbar spine, the psoas helps hold your low back steady. Research describes it helping stabilize the lumbar spine while you sit. It can also help bend your spine forward and to the side.
 
-* **Origin:** Transverse processes, vertebral bodies, and intervertebral discs of **T12–L5**
-* **Insertion:** Lesser trochanter of the femur
+### Links your upper and lower body
 
-Because of this attachment, the psoas is one of the only muscles that directly connects the **lumbar spine to the lower extremity**.
+Your psoas is part of the chain that passes force between your legs and your trunk. In a golf swing, power starts from the ground up. A psoas that works well helps that power move smoothly instead of getting stuck at the hips or low back.
 
-That alone makes it unique.
+## The nerve connection
 
-***
+The **lumbar plexus**, a bundle of nerves that runs to your hips and legs, travels right through the psoas. Its branches come out on every side of the muscle.
 
-## Structure and Position
+That is why I take the psoas seriously. When it is cranky, it can feel like a deep, hard to pin down ache in the front of the hip or low back.
 
-The psoas runs deep in the abdomen, sitting:
+## Why it takes skill to work on
 
-* In front of the lumbar spine
-* Behind the abdominal organs
-* Alongside important structures like nerves and blood vessels
+The psoas sits deep, behind your organs and next to major nerves and blood vessels. You cannot see it, and you cannot really reach it from your back. Working on it safely takes good anatomy training and slow, careful pressure.
 
-It passes through the pelvis and joins with the iliacus before attaching to the femur.
+It is one of the areas I work on most with clients who have tight hips and low back pain.
 
-Because of its depth and location:
+## Keep reading
 
-* It cannot be seen externally
-* It cannot be effectively accessed from the back
-* It requires specific anatomical knowledge to work with safely
+Now that you know what the psoas is, find out why it gets so tight and what actually helps in [Tight Hips and Low Back Pain? Check Your Psoas](/blog/psoas-storage-of-all-stress).
 
-***
+## Sources
 
-## Primary Functions
-
-The psoas is often labeled as a “hip flexor,” but that’s only part of the picture.
-
-### 1. Hip Flexion
-
-Its most recognized role is lifting the femur toward the torso.
-
-This is used in:
-
-* Walking
-* Running
-* Climbing stairs
-* Athletic movement
-
-***
-
-### 2. Spinal Stabilization
-
-Because it attaches directly to the lumbar spine, the psoas plays a major role in stabilizing the spine during movement.
-
-It helps:
-
-* Control lumbar positioning
-* Support segmental stability
-* Assist in maintaining posture
-
-***
-
-### 3. Movement Control (Not Just Movement Creation)
-
-This is where things get more advanced.
-
-The psoas doesn’t just create motion—it **controls and regulates it**.
-
-It works with the nervous system to:
-
-* Monitor movement
-* Adjust tension
-* Protect the spine when needed
-
-***
-
-### 4. Force Transfer Between Upper and Lower Body
-
-Since it connects the spine to the femur, the psoas is a key player in transferring force.
-
-This is critical in:
-
-* Rotation
-* Athletic performance
-* Coordinated movement patterns
-
-***
-
-## Relationship to the Nervous System
-
-The psoas sits very close to the **lumbar plexus**, a network of nerves that supply the lower body.
-
-Because of this relationship:
-
-* It is highly responsive to stress
-* It can become protective quickly
-* It plays a role in guarding and tension patterns
-
-This is one reason why the psoas is often described as a **“reactive” muscle** rather than just a mechanical one.
-
-***
-
-## The Psoas Minor (When Present)
-
-Not everyone has a psoas minor.
-
-When it is present:
-
-* It originates from T12–L1
-* It inserts into the pelvic brim
-
-Its function is minimal compared to the psoas major, but it may assist in spinal stability.
-
-***
-
-## Why the Psoas Is Unique
-
-Most muscles either:
-
-* Move a joint
-* Stabilize a joint
-
-The psoas does both—and more.
-
-It:
-
-* Connects the spine to the leg
-* Influences posture
-* Assists in movement
-* Regulates stability
-* Interacts closely with the nervous system
-
-Very few muscles operate at that level.
-
-***
-
-## Clinical Relevance
-
-Because of its location and function, the psoas is involved in a wide range of movement patterns and dysfunctions.
-
-It is commonly associated with:
-
-* Lumbar spine mechanics
-* Hip movement and control
-* Pelvic positioning
-* Movement compensation patterns
-
-Its influence is rarely isolated—it typically affects multiple regions at once.
-
-***
-
-## Final Thoughts
-
-The psoas isn’t just another muscle to stretch or strengthen.
-
-It’s a **deep, central structure** that sits at the intersection of:
-
-* Movement
-* Stability
-* Posture
-* Nervous system response
-
-Understanding its anatomy gives you a better understanding of how the body actually functions as a system—not just a collection of parts.
+- [StatPearls: Anatomy, Bony Pelvis and Lower Limb, Psoas Major (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK535418/)

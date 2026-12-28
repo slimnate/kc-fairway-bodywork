@@ -1,164 +1,87 @@
 ---
-title: Thoracic Outlet Syndrome: Causes, Symptoms, and Treatment
-excerpt: Thoracic Outlet Syndrome: Causes, Symptoms, and Treatment Kansas City Massage Therapy Insight Thoracic Outlet Syndrome TOS is a condition that occurs when ner...
-tags: Thoracic Outlet Syndrome, Shoulder Mobility
+title: Thoracic Outlet Syndrome: Symptoms, Causes and What Helps
+excerpt: Numb ring and pinkie fingers or a heavy, tired arm can come from thoracic outlet syndrome. Here is what it is, what causes it and how bodywork can help.
+tags: Neck and Shoulders, Nerve Pain, Golf
 published: 2026-03-16
-updated: 2026-03-16
-cover: 
+updated: 2026-12-24
+cover:
+coverAlt:
 author: Anthony Snell
 ---
-# **Thoracic Outlet Syndrome: Causes, Symptoms, and Treatment**
+In 2025, I woke up one night with my pinkie and ring finger numb and swollen. I had no idea what was causing it, and it scared me.
 
-*Kansas City Massage Therapy Insight*
+After doing my own research and talking with healthcare professionals, I learned those symptoms can be linked to thoracic outlet syndrome. Bodywork and chiropractic care helped my symptoms improve. That experience is why this was the very first topic on my blog.
 
-Thoracic Outlet Syndrome (TOS) is a condition that occurs when nerves or blood vessels become compressed in the narrow space between the collarbone (clavicle) and the first rib. This area, known as the **thoracic outlet**, is where important structures such as the **brachial plexus nerves and subclavian vessels** travel from the neck into the arm. When this space becomes restricted, it can lead to symptoms such as pain, numbness, tingling, or weakness in the shoulder, arm, or hand.
+> **Quick takeaways**
+> 
+> - Thoracic outlet syndrome (TOS) happens when nerves or blood vessels get squeezed between your collarbone and first rib.
+> - About 95% of cases involve the nerves, often causing numbness or tingling in the ring and little fingers.
+> - Posture, repetitive arm movement, an extra rib and old injuries can all play a part.
+> - Some symptoms need a doctor right away. See the list near the end.
 
-I chose this as the first topic for my blog because I personally experienced symptoms of thoracic outlet syndrome earlier last year. One night I woke up with my pinkie and ring finger numb and swollen, which was concerning because I didn’t know what was causing it. After doing more research and speaking with healthcare professionals, I learned these symptoms can be associated with thoracic outlet syndrome. With bodywork and chiropractic care, my symptoms have been improving, which inspired me to learn more about the condition and share this information with others.
+## What is the thoracic outlet?
 
-Thoracic outlet syndrome most commonly involves **nerve compression**, known as **neurogenic thoracic outlet syndrome**, which accounts for approximately **90–95% of cases**.
+The thoracic outlet is the narrow space between your collarbone and your first rib. A lot passes through that small space on its way from your neck to your arm:
 
-***
+- **The brachial plexus**, the bundle of nerves that runs your arm and hand
+- **The subclavian artery**, which brings blood to your arm
+- **The subclavian vein**, which carries blood back
 
-<br />
+When that space gets tight, those structures get squeezed. That is thoracic outlet syndrome.
 
-# **What Is Thoracic Outlet Syndrome?**
+## The three types
 
-The thoracic outlet is the narrow passageway between the **collarbone (clavicle)** and the **first rib**. Several important structures pass through this region, including:
+- **Neurogenic (about 95%)**: the nerves get pinched. This is the common one.
+- **Venous (about 4%)**: the vein gets squeezed.
+- **Arterial (about 1%)**: the artery gets squeezed. This is the rarest.
 
-• The **brachial plexus** (a network of nerves that controls movement and sensation in the arm)\
-• The **subclavian artery\
-**• The **subclavian vein**
+## Common symptoms
 
-When the surrounding muscles, bones, or connective tissues compress these structures, it can disrupt normal nerve signaling or blood flow to the arm and hand. This compression is what leads to the symptoms associated with thoracic outlet syndrome.
+With the nerve type, people often notice:
 
-***
+- Numbness or tingling, often in the ring and little fingers
+- Aching in the neck, shoulder, arm or hand
+- A weak or tired hand
+- An arm that feels heavy or wears out fast, especially overhead
 
-<br />
+## What causes it
 
-## **Common Symptoms of Thoracic Outlet Syndrome**
+- **Posture:** drooping shoulders and a head that sits forward can narrow the space.
+- **Repetitive movement:** the same arm motions over and over for work or sports.
+- **Tight spots along the path:** the nerves pass between the scalene muscles on the side of your neck and under the pec minor in your chest.
+- **An extra rib:** some people are born with a cervical rib that crowds the area.
+- **Injury:** something like a car accident can leave swelling and scar tissue behind.
 
-People with thoracic outlet syndrome may experience a variety of symptoms depending on whether nerves or blood vessels are compressed.
+It is diagnosed most often in adults between 20 and 50, and women are more than three times as likely to be diagnosed as men.
 
-Common symptoms include:
+## Why golfers should pay attention
 
-• Tingling or numbness in the arm or fingers\
-• Weak grip strength\
-• Pain in the neck, shoulder, or upper arm\
-• Arm fatigue during activity\
-• Heaviness in the arm
+Golf asks a lot of your shoulders and grip. If the nerves through your thoracic outlet are irritated, you might notice grip fatigue, tingling fingers or a tired arm late in a round. Your hands are your only connection to the club, so that matters.
 
-Less commonly, vascular compression may cause:
+## How bodywork can help
 
-• Coldness in the hand\
-• Swelling in the arm\
-• Changes in skin color
+Bodywork does not fix an extra rib. But it can help with the muscle and posture side of things. In a session, I focus on:
 
-Symptoms may worsen with **poor posture, repetitive overhead movement, or prolonged desk work**.
+- The scalenes along the side of your neck
+- Your pecs, especially pec minor
+- Moving your shoulder blade and upper back better
+- Opening up your posture so that space has more room
 
-***
+That is the same kind of work that helped me.
 
-<br />
+## When to see a doctor
 
-## **What Causes Thoracic Outlet Syndrome?**
+TOS can look a lot like other problems, like a pinched nerve in the neck or carpal tunnel. If you keep having symptoms, get checked by a healthcare professional. Care usually starts without surgery, with things like physical therapy and posture work.
 
-Thoracic outlet syndrome is often associated with **postural imbalances, muscular tightness, or structural variations** that reduce the space around the nerves and blood vessels.
+**Get care right away** if you notice:
 
-Common contributing factors include:
+- Sudden swelling in your arm, or your arm or hand changing color
+- Sudden, severe pain in your hand, or sudden changes in your fingers
+- A cold, pale arm with a weak pulse
+- Hand or arm muscles that look smaller or keep getting weaker
 
-### **Rounded Shoulder Posture**
+## Sources
 
-Forward shoulder posture can narrow the thoracic outlet and increase pressure on surrounding structures.
-
-### **Tight Chest Muscles**
-
-The **pectoralis minor** muscle can pull the shoulder forward and contribute to compression in the region.
-
-### **Tight Scalene Muscles**
-
-The **scalene muscles**, located on the side of the neck, attach to the first and second rib and may compress the brachial plexus when tight.
-
-### **Repetitive Overhead Activity**
-
-Athletes and individuals performing repeated overhead movements may develop muscle imbalances that contribute to thoracic outlet compression.
-
-### **Anatomical Variations**
-
-Some individuals are born with structural differences, such as an extra rib known as a **cervical rib**, which may increase the likelihood of compression.
-
-***
-
-<br />
-
-## **Why Thoracic Outlet Syndrome Matters for Golfers**
-
-Golf requires a combination of **shoulder mobility, spinal rotation, and strong grip control**.
-
-When the nerves passing through the thoracic outlet become compressed, golfers may notice symptoms such as:
-
-• Reduced shoulder mobility\
-• Arm fatigue during swings\
-• Decreased grip strength\
-• Neck or shoulder discomfort
-
-Over time, these issues may affect **swing mechanics, power, and overall performance**.
-
-Maintaining healthy shoulder mechanics and upper body mobility can be important for both performance and injury prevention.
-
-***
-
-<br />
-
-## **How Bodywork Can Help**
-
-Performance-focused bodywork can help address some of the muscular factors that contribute to thoracic outlet compression.
-
-Treatment approaches may focus on:
-
-• Reducing tension in the **scalene muscles\
-**• Releasing tight **pectoral muscles\
-**• Improving **shoulder and scapular mobility\
-**• Supporting better **postural alignment**
-
-Improving mobility in these areas can help reduce stress on the nerves and blood vessels that pass through the thoracic outlet.
-
-***
-
-<br />
-
-## **When to Seek Medical Evaluation**
-
-Thoracic outlet syndrome can sometimes present with symptoms similar to other conditions, including:
-
-• Cervical radiculopathy\
-• Carpal tunnel syndrome\
-• Shoulder impingement
-
-If symptoms include **significant weakness, swelling, severe pain, or changes in arm or hand color**, it is important to seek evaluation from a qualified healthcare professional.
-
-***
-
-<br />
-
-## **Final Thoughts**
-
-Thoracic outlet syndrome often develops gradually due to **postural habits, muscle tension, and repetitive movement patterns**. Addressing these contributing factors early may help improve mobility, reduce discomfort, and support healthier movement over time.
-
-For active individuals and golfers, maintaining **good posture, shoulder mobility, and proper upper body mechanics** plays an important role in supporting long-term movement, comfort, and performance.
-
-***
-
-<br />
-
-## **References**
-
-Illig KA, Donahue D, Duncan A, et al. *Thoracic Outlet Syndrome.* StatPearls Publishing. 2023.\
-<https://www.ncbi.nlm.nih.gov/books/NBK557450/>
-
-Mayo Clinic. *Thoracic Outlet Syndrome.\
-*<https://www.mayoclinic.org/diseases-conditions/thoracic-outlet-syndrome>
-
-Cleveland Clinic. *Thoracic Outlet Syndrome.\
-*<https://my.clevelandclinic.org/health/diseases/16806-thoracic-outlet-syndrome>
-
-American Academy of Orthopaedic Surgeons (AAOS). *Thoracic Outlet Syndrome.\
-*<https://orthoinfo.aaos.org/en/diseases--conditions/thoracic-outlet-syndrome/>
+- [Mayo Clinic: Thoracic outlet syndrome, symptoms and causes](https://www.mayoclinic.org/diseases-conditions/thoracic-outlet-syndrome/symptoms-causes/syc-20353988)
+- [OrthoInfo, American Academy of Orthopaedic Surgeons: Thoracic Outlet Syndrome](https://www.orthoinfo.org/bodypart/shoulder/thoracic-outlet-syndrome)
+- [Khabyeh-Hasbani et al.: Current Concepts in the Management of Neurogenic Thoracic Outlet Syndrome (Plastic and Reconstructive Surgery Global Open, 2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9984160/)

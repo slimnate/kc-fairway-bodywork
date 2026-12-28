@@ -1,271 +1,76 @@
 ---
-title: Psoas: Storage of All Stress
-excerpt: The psoas plays a major role in movement and stress response. Learn how it affects low back pain, tight hips, and overall performance.
-tags: Psoas, Low Back Pain, Hip Mobility
+title: Tight Hips and Low Back Pain? Check Your Psoas
+excerpt: Hips that stay tight no matter how much you stretch may be guarding. Learn how the psoas reacts to sitting, stress and load, and what actually helps.
+tags: Low Back and Hips, Golf
 published: 2026-04-13
-updated: 2026-04-13
-cover: 
+updated: 2026-12-24
+cover:
+coverAlt:
 author: Anthony Snell
 ---
-# Psoas: Storage of All Stress
+Do your hips feel tight no matter how much you stretch? Does your low back ache after a long day of sitting or a round of golf? Your psoas might be part of the story.
 
-*How the psoas responds to stress, affects movement, and contributes to low back and hip pain*
+This is one of the most common things I see in my office. A tight psoas is rarely just short. Most of the time it is guarding.
 
-<br />
+New to the psoas? Start with [The Psoas Muscle: What It Is and What It Does](/blog/psoas-muscle-anatomy-function).
 
-The psoas muscle is often talked about in terms of movement—hip flexion, posture, stability.
+> **Quick takeaways**
+> 
+> - A psoas that never lets go is often protecting your low back, not just short.
+> - Long hours of sitting, repetitive movement and stress can all add to that tension.
+> - Stretching alone usually gives short relief, then the tightness comes back.
+> - What helps is calming the guarding and getting your hips and core working together again.
 
-But there’s another side to it that doesn’t get enough attention.
+## "The psoas stores stress"
 
-**The psoas is heavily influenced by stress.**
+You may have heard that saying. Research does not show the psoas literally storing stress or emotions. It is still a helpful way to think about it.
 
-Not just physical stress from movement…
+Your psoas helps steady your low back. When your body feels like it needs more stability, it can turn up the tension there. That can come from a lot of places:
 
-But the overall load placed on your body.
+- Sitting for hours
+- The same movement over and over, like thousands of golf swings
+- Being tired or run down
+- A stressful season of life
 
-And when that load builds up, this muscle is often one of the first places it shows up.
+Add enough of those together and the tension stops letting go. It becomes your new normal.
 
-***
+## Signs your psoas may be involved
 
-## What Makes the Psoas So Sensitive?
+- Hips that feel tight no matter how much you stretch
+- A low back ache after sitting, driving or a round of golf
+- A deep, hard to pin down tightness in the front of your hip
+- Trouble standing up tall after you have been sitting a while
+- A hip that feels stuck when you try to turn
 
-The psoas sits deep in the body, connecting the lumbar spine to the femur.
+These signs can come from other things too. That is why I look at the whole picture before I work.
 
-But more importantly, it sits close to:
+## Why stretching does not stick
 
-* The diaphragm
-* The lumbar plexus (nerves)
-* The core stabilization system
+The psoas sits deep in your body. A typical hip flexor stretch does not change why it is holding on in the first place. If your body is guarding for stability, it will tighten right back up once you stop stretching.
 
-Because of this, it plays a role in both:
+So you get a little relief, and then the tightness comes back. Sound familiar?
 
-* Movement
-* Protection
+## What it means for your low back
 
-It responds quickly when the body feels like it needs to stabilize or guard.
+Your psoas attaches right to your lumbar spine. When it stays tense, your low back can feel tight, compressed and achy, especially after sitting.
 
-***
+When your hips do not move well, your low back also starts doing their job. For golfers, that means your low back ends up taking more of the turn in your swing. Your low back is built more for stability than for rotation, so it usually complains.
 
-## The “Storage” Idea (What It Actually Means)
+## What actually helps
 
-You may have heard the phrase:
+You cannot force a guarding muscle to relax. You have to give it a reason to let go. In a session, that usually means:
 
-**“The psoas stores stress.”**
+- Slow, careful hands-on work on the psoas and the tissue around it
+- Getting your hips moving well, so your low back is not doing their job
+- Working on your breathing and your diaphragm, which sits right next to the top of the psoas
+- Simple movements to help your hips and core work as a team again
 
-Not literally.
+When the guarding calms down, your hips can open up and your low back gets a break.
 
-But it *does* respond to the total load on your system—both physical and neurological.
+## Golfer?
 
-When your body experiences:
+Tight hips limit how well you load and turn in your swing. See how I help golfers move better on my [golf page](/golf).
 
-* Prolonged sitting
-* Repetitive movement
-* Poor posture
-* Physical fatigue
-* Mental or emotional stress
+## Sources
 
-The psoas can increase tension as a protective response.
-
-Over time, that tension builds.
-
-And instead of releasing, it becomes the new normal.
-
-***
-
-## What Happens When Stress Accumulates
-
-When the psoas stays in a shortened, overactive, or protective state, it begins to affect multiple systems.
-
-This is where symptoms start to show up.
-
-***
-
-## Low Back Pain
-
-Because the psoas attaches directly to the lumbar spine, increased tension can:
-
-* Pull on the vertebrae
-* Increase compression
-* Limit normal movement
-
-This often presents as:
-
-* Chronic low back discomfort
-* Pain after sitting
-* A constant feeling of tightness or pressure
-
-***
-
-## Tight Hips That Don’t Improve
-
-A common pattern is feeling like your hips are always tight—no matter how much you stretch.
-
-That’s because:
-
-* The psoas is deep and not easily accessed
-* It doesn’t respond the same way as superficial muscles
-* It may be holding tension for stability, not just length
-
-So stretching provides temporary relief…
-
-But the tension returns.
-
-***
-
-## Postural Changes
-
-When the psoas is consistently tight, it can influence pelvic positioning.
-
-This may lead to:
-
-* Anterior pelvic tilt
-* Increased arch in the low back
-* A forward shift in posture
-
-Over time, this changes how the body loads and moves.
-
-***
-
-## Reduced Movement Efficiency
-
-The psoas plays a key role in connecting the upper and lower body.
-
-When it’s not functioning properly:
-
-* Movement becomes less coordinated
-* Force transfer is disrupted
-* Compensation patterns develop
-
-Instead of smooth, efficient motion…
-
-You get restriction and overuse elsewhere.
-
-For rotational athletes—especially golfers—this becomes even more important.
-
-If the psoas isn’t functioning well, it can limit how effectively you generate and transfer power through the swing.
-
-***
-
-## Compensation Through the Low Back
-
-When the hips don’t move well, the body finds another way.
-
-Most often, that means:
-
-* The low back takes on more rotation
-* The spine absorbs more force
-* Stability decreases while tension increases
-
-This is where performance and durability start to drop.
-
-***
-
-## Breathing and Core Disruption
-
-The psoas works closely with the diaphragm and deep core system.
-
-When it becomes overactive:
-
-* Breathing can become shallow
-* Core engagement becomes less effective
-* The body relies more on tension than stability
-
-This reinforces the cycle of tightness and compensation.
-
-***
-
-## Nervous System Influence
-
-This is where the stress connection really comes in.
-
-The psoas is influenced by the nervous system.
-
-When your body feels:
-
-* Overworked
-* Fatigued
-* Stressed
-
-It may increase tone in the psoas as a protective response.
-
-That’s why:
-
-* The muscle feels constantly tight
-* It doesn’t “let go” easily
-* Stretching alone doesn’t create lasting change
-
-***
-
-## Common Signs the Psoas Is Involved
-
-You may be dealing with psoas-related dysfunction if you notice:
-
-* Persistent low back discomfort
-* Tight hips that don’t improve
-* Limited hip extension
-* Difficulty rotating
-* Pain after sitting for long periods
-* A deep, hard-to-pinpoint restriction in the front of the hip
-
-***
-
-## The Bigger Picture
-
-The psoas isn’t just reacting to one thing.
-
-It’s responding to the **total load on your system**:
-
-* How you move
-* How you sit
-* How you breathe
-* How your body manages stress
-
-That’s why its effects are rarely isolated.
-
-***
-
-## What Actually Helps
-
-Improving how the psoas functions isn’t about forcing it to relax.
-
-It’s about addressing the system it’s responding to.
-
-That may include:
-
-* Targeted bodywork to reduce excessive tone
-* Improving breathing and diaphragm function
-* Restoring proper hip and core coordination
-* Reducing overall physical load and compensation patterns
-
-This is why focusing on just stretching your hips usually isn’t enough.
-
-You have to address the system—not just the symptom.
-
-***
-
-## Final Thoughts
-
-The idea that the psoas “stores stress” isn’t just a catchy phrase.
-
-It’s a useful way to understand how this muscle behaves.
-
-It reflects what’s going on in your body.
-
-And when it stays in a protective state…
-
-You feel it.
-
-In your hips.\
-In your low back.\
-In your movement.
-
-Understanding that connection is what helps move from chasing symptoms…
-
-To actually addressing what’s driving them.
-
-If you’re dealing with tight hips, low back discomfort, or limited rotation…\
-it’s time to address what’s actually driving it.
-
-**Book your session at KC Fairway Bodywork and start moving better.**
-
-# [Book Now](https://www.massagebook.com/therapists/kc-fairway-bodywork/services?src=external)
+- [StatPearls: Anatomy, Bony Pelvis and Lower Limb, Psoas Major (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK535418/)

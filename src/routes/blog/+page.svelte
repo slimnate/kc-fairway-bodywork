@@ -96,77 +96,66 @@
 	}
 </script>
 
-<SeoHead title="Blog - {meta.title}" description={getPageDescription('/blog')} />
+<SeoHead title="Blog | {meta.name}" description={getPageDescription('/blog')} />
 
 <!-- Hero Section -->
-<section class="bg-blur px-6 py-12 pt-24 text-center">
-	<div class="mx-auto max-w-4xl">
-		<h1 class="text-secondary mb-6 text-4xl font-bold uppercase md:text-5xl">Blog</h1>
+<section class="bg-blur px-6 pt-24 pb-8 text-center">
+	<div class="mx-auto max-w-3xl">
+		<h1 class="text-secondary mb-4 text-4xl font-bold uppercase md:text-5xl">Blog</h1>
 		<p class="text-base-content/85 mx-auto max-w-2xl text-lg">
-			Latest articles and insights from KC Fairway Bodywork
+			Short, practical reads on mobility, pain and golf from Anthony Snell, LMT, in Midtown Kansas
+			City.
 		</p>
 	</div>
 </section>
 
-<!-- Filters Section -->
-<section
-	class="triangle bg-base-300 px-6 py-12 text-center"
-	style="--triangle-color: var(--color-base-300); --bg-color: var(--color-base-300);"
->
-	<div class="mx-auto max-w-6xl">
-		<!-- Search -->
-		<div class="mb-6">
-			<input
-				type="text"
-				placeholder="Search posts..."
-				class="input input-bordered border-primary/30 focus:border-primary focus:outline-primary mx-auto w-full max-w-md"
-				bind:value={searchQuery}
-				oninput={handleSearch}
-			/>
-		</div>
+<!-- Search and topics -->
+<section class="px-2 pb-6">
+	<div class="mx-auto flex max-w-6xl flex-col items-center gap-4">
+		<input
+			type="search"
+			placeholder="Search posts..."
+			aria-label="Search posts"
+			class="input input-bordered border-primary/30 focus:border-secondary focus:outline-secondary w-full max-w-md"
+			bind:value={searchQuery}
+			oninput={handleSearch}
+		/>
 
-		<!-- Tags Filter -->
 		{#if allTags.length > 0}
-			<div>
-				<p class="text-primary mb-4 text-sm font-semibold uppercase">Filter by Tag:</p>
-
-				<div class="flex flex-wrap justify-center gap-2">
+			<div class="flex flex-wrap justify-center gap-2" aria-label="Filter by topic">
+				<button
+					class="badge badge-lg cursor-pointer transition-all {selectedTag === null
+						? 'border-secondary bg-secondary text-secondary-content'
+						: 'border-secondary/40 bg-base-100/60 text-base-content hover:border-secondary'}"
+					onclick={handleClearTag}
+				>
+					All
+				</button>
+				{#each allTags as tag}
 					<button
-						class="badge badge-lg border-primary/30 hover:border-primary hover:bg-primary/20 cursor-pointer transition-all {selectedTag ===
-						null
-							? 'bg-primary text-primary-content'
-							: 'bg-primary/10 text-primary'}"
-						onclick={handleClearTag}
+						class="badge badge-lg cursor-pointer transition-all {selectedTag === tag
+							? 'border-secondary bg-secondary text-secondary-content'
+							: 'border-secondary/40 bg-base-100/60 text-base-content hover:border-secondary'}"
+						onclick={() => handleTagClick(tag)}
 					>
-						All Posts
+						{tag}
 					</button>
-					{#each allTags as tag}
-						<button
-							class="badge badge-lg border-primary/30 hover:border-primary hover:bg-primary/20 cursor-pointer transition-all {selectedTag ===
-							tag
-								? 'bg-primary text-primary-content'
-								: 'bg-primary/10 text-primary'}"
-							onclick={() => handleTagClick(tag)}
-						>
-							{tag}
-						</button>
-					{/each}
-				</div>
+				{/each}
 			</div>
 		{/if}
 	</div>
 </section>
 
 <!-- Posts Grid Section -->
-<section class="bg-blur grow px-6 py-12 pt-24">
-	<div class="mx-auto max-w-7xl">
+<section class="grow px-2 pt-4 pb-16">
+	<div class="mx-auto max-w-6xl">
 		{#if paginatedPosts.length === 0}
-			<div class="card bg-base-100/70 mx-auto max-w-2xl border-2 shadow-xl">
+			<div class="card bg-base-100/70 mx-auto max-w-2xl border shadow-xl">
 				<div class="card-body py-12 text-center">
-					<p class="text-base-content/60 text-lg">No blog posts found</p>
+					<p class="text-base-content/70 text-lg">No blog posts found</p>
 					{#if searchQuery || selectedTag}
-						<p class="text-base-content/50 mt-2 text-sm">
-							Try adjusting your search or filter criteria.
+						<p class="text-base-content/60 mt-2 text-sm">
+							Try a different search or topic.
 						</p>
 					{/if}
 				</div>
@@ -176,51 +165,45 @@
 				{#each paginatedPosts as post}
 					<a
 						href="/blog/{post.slug}"
-						class="card bg-base-100/70 group border-primary/30 hover:border-primary h-full transform border-2 shadow-lg transition-all hover:scale-105 hover:shadow-xl"
+						class="card bg-base-100/70 group border-primary/20 hover:border-secondary h-full overflow-hidden border text-left shadow-lg transition-all hover:-translate-y-1 hover:shadow-xl"
 					>
-						{#if post.cover}
-							<figure class="h-48 overflow-hidden">
+						<figure class="bg-base-300 aspect-video overflow-hidden">
+							{#if post.cover}
 								<img
 									src={post.cover}
-									alt={post.title}
+									alt={post.coverAlt || post.title}
 									width="1200"
-									height="630"
+									height="675"
 									loading="lazy"
 									decoding="async"
-									class="h-full w-full object-cover transition-transform group-hover:scale-105"
+									class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
 								/>
-							</figure>
-						{/if}
-						<div class="card-body">
-							<h2 class="card-title text-primary group-hover:text-primary/80 transition-colors">
+							{:else}
+								<div
+									class="from-base-300 to-base-100 flex h-full w-full items-center justify-center bg-linear-to-br"
+								>
+									<img src="/img/logo_256.webp" alt="" width="256" height="128" class="w-32 opacity-80" />
+								</div>
+							{/if}
+						</figure>
+						<div class="card-body gap-3 p-6">
+							{#if post.tags[0]}
+								<span class="text-secondary text-xs font-semibold tracking-wide uppercase"
+									>{post.tags[0]}</span
+								>
+							{/if}
+							<h2 class="text-secondary text-xl leading-snug font-bold group-hover:underline">
 								{post.title}
 							</h2>
 							{#if post.excerpt}
 								<p class="text-base-content/85 line-clamp-3 text-sm">{post.excerpt}</p>
 							{/if}
-							<div class="card-actions mt-4 flex items-center justify-between">
-								<div class="flex flex-wrap gap-1">
-									{#each post.tags.slice(0, 3) as tag}
-										<span
-											class="badge badge-sm border-primary/30 bg-primary/10 text-primary shadow-sm"
-											>{tag}</span
-										>
-									{/each}
-									{#if post.tags.length > 3}
-										<span
-											class="badge badge-sm border-primary/30 bg-primary/10 text-primary shadow-sm"
-											>+{post.tags.length - 3}</span
-										>
-									{/if}
-								</div>
-							</div>
-							<div class="text-base-content/60 mt-2 flex items-center justify-between text-xs">
-								{#if post.author}
-									<span>{post.author}</span>
-								{/if}
+							<div class="text-base-content/60 mt-auto flex flex-wrap gap-2 pt-2 text-xs">
 								{#if post.published}
-									<span>{formatPostDate(post.published)}</span>
+									<time datetime={post.published}>{formatPostDate(post.published)}</time>
+									<span aria-hidden="true">·</span>
 								{/if}
+								<span>{post.readMinutes} min read</span>
 							</div>
 						</div>
 					</a>
