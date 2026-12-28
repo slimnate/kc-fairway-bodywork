@@ -4,8 +4,8 @@ excerpt: Numb ring and pinkie fingers or a heavy, tired arm can come from thorac
 tags: Neck and Shoulders, Nerve Pain, Golf
 published: 2026-03-16
 updated: 2026-12-24
-cover:
-coverAlt:
+cover: /img/blog/thoracic-outlet-syndrome-cover.jpg
+coverAlt: KC Fairway Bodywork blog cover that reads "Thoracic Outlet Syndrome: Symptoms, Causes and What Helps"
 author: Anthony Snell
 ---
 In 2025, I woke up one night with my pinkie and ring finger numb and swollen. I had no idea what was causing it, and it scared me.

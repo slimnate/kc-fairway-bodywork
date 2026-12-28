@@ -4,8 +4,8 @@ excerpt: Tingling in your hand can start in your neck, shoulder, elbow or wrist.
 tags: Nerve Pain, Neck and Shoulders, Golf
 published: 2026-04-30
 updated: 2026-12-24
-cover:
-coverAlt:
+cover: /img/blog/tingling-in-hand-causes-treatment-kansas-city-cover.jpg
+coverAlt: KC Fairway Bodywork blog cover that reads "Why Is My Hand Tingling? Common Causes and What Helps"
 author: Anthony Snell
 ---
 Tingling in your hand can seem small at first. Maybe it shows up when you wake up, while you are typing, or when you grip a golf club.

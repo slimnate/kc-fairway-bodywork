@@ -4,8 +4,8 @@ excerpt: Limited rotation in your golf swing is not always tight muscles. Learn 
 tags: Golf, Mobility
 published: 2026-03-25
 updated: 2026-12-24
-cover:
-coverAlt:
+cover: /img/blog/golf-swing-tight-rotation-kansas-city-rotatores-cover.jpg
+coverAlt: KC Fairway Bodywork blog cover that reads "Tight Golf Swing? Your Spine May Be Protecting You"
 author: Anthony Snell
 ---
 If your golf swing feels tight or short, you have probably been told to stretch more. Sometimes that helps. A lot of the time it does not.
