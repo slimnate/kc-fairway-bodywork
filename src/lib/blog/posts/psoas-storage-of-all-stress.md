@@ -4,8 +4,8 @@ excerpt: Hips that stay tight no matter how much you stretch may be guarding. Le
 tags: Low Back and Hips, Golf
 published: 2026-04-13
 updated: 2026-12-24
-cover:
-coverAlt:
+cover: /img/blog/psoas-storage-of-all-stress-cover.jpg
+coverAlt: KC Fairway Bodywork blog cover that reads "Tight Hips and Low Back Pain? Check Your Psoas"
 author: Anthony Snell
 ---
 Do your hips feel tight no matter how much you stretch? Does your low back ache after a long day of sitting or a round of golf? Your psoas might be part of the story.

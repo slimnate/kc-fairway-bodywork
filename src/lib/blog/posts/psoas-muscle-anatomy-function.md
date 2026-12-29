@@ -4,8 +4,8 @@ excerpt: The psoas is the main muscle linking your low back to your legs. Here i
 tags: Low Back and Hips, Mobility
 published: 2026-04-03
 updated: 2026-12-24
-cover:
-coverAlt:
+cover: /img/blog/psoas-muscle-anatomy-function-cover.jpg
+coverAlt: KC Fairway Bodywork blog cover that reads "The Psoas Muscle: What It Is and What It Does"
 author: Anthony Snell
 ---
 The psoas (say it "SO-az") is one of the most talked about muscles in my world, and one of the most misunderstood. People call it a hip flexor and stop there. It does a lot more than that!
